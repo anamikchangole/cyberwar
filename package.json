@@ -1,0 +1,11 @@
+{
+  "name": "practical-files",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practical Files repository with inline viewer, direct download, and lab quick-reference notes.",
+  "scripts": {
+    "sync": "node scripts/sync-files.mjs",
+    "dev": "npx --yes serve . -l 4173",
+    "build": "node scripts/sync-files.mjs"
+  }
+}

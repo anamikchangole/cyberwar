@@ -1,0 +1,112 @@
+[
+  {
+    "fileName": "Cross-Site Scripting (XSS) Attack.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 183869,
+    "sizeLabel": "180 KB",
+    "url": "files/Cross-Site%20Scripting%20(XSS)%20Attack.pdf",
+    "description": "Practical 10 · XSS vulnerabilities, injection demo & prevention",
+    "pages": 20
+  },
+  {
+    "fileName": "Digital Signature using GPG- Creating and verifying digital signatures.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 106653,
+    "sizeLabel": "104 KB",
+    "url": "files/Digital%20Signature%20using%20GPG-%20Creating%20and%20verifying%20digital%20signatures.pdf",
+    "description": "Practical 12 · GPG key pair generation, signing & verification",
+    "pages": 6
+  },
+  {
+    "fileName": "Firewall Configuration – Blocking Incoming Traffic.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 79586,
+    "sizeLabel": "78 KB",
+    "url": "files/Firewall%20Configuration%20%E2%80%93%20Blocking%20Incoming%20Traffic.pdf",
+    "description": "Practical 5 · Inbound firewall rules & blocking unauthorized connections",
+    "pages": 4
+  },
+  {
+    "fileName": "Intrusion Detection using Snort- Detecting and alerting on suspicious traffic.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 119583,
+    "sizeLabel": "117 KB",
+    "url": "files/Intrusion%20Detection%20using%20Snort-%20Detecting%20and%20alerting%20on%20suspicious%20traffic.pdf",
+    "description": "Practical 6 · Network IDS setup & custom Snort alert rules",
+    "pages": 6
+  },
+  {
+    "fileName": "JohnTheRipper.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 82323,
+    "sizeLabel": "80 KB",
+    "url": "files/JohnTheRipper.pdf",
+    "description": "Practical 5 · Password hash auditing with John the Ripper",
+    "pages": 5
+  },
+  {
+    "fileName": "Nmap_Practical.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 88238,
+    "sizeLabel": "86 KB",
+    "url": "files/Nmap_Practical.pdf",
+    "description": "Network Mapper port scanning, service & OS detection",
+    "pages": 7
+  },
+  {
+    "fileName": "Practical_13_Network_Traffic_Analysis_Wireshark.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 95675,
+    "sizeLabel": "93 KB",
+    "url": "files/Practical_13_Network_Traffic_Analysis_Wireshark.pdf",
+    "description": "Practical 13 · Packet capture & insecure protocol analysis in Wireshark",
+    "pages": 5
+  },
+  {
+    "fileName": "Secure Coding Practices.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 153864,
+    "sizeLabel": "150 KB",
+    "url": "files/Secure%20Coding%20Practices.pdf",
+    "description": "Practical 11 · Secure Python Flask login with input validation & hashing",
+    "pages": 22
+  },
+  {
+    "fileName": "SQL Injection Attack- Understanding SQL Injection Vulnerabilities.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 150158,
+    "sizeLabel": "147 KB",
+    "url": "files/SQL%20Injection%20Attack-%20Understanding%20SQL%20Injection%20Vulnerabilities.pdf",
+    "description": "Practical 9 · DVWA SQL injection testing & parameterized queries",
+    "pages": 15
+  },
+  {
+    "fileName": "Vulnerability Scanning using OpenVAS.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 136970,
+    "sizeLabel": "134 KB",
+    "url": "files/Vulnerability%20Scanning%20using%20OpenVAS.pdf",
+    "description": "Vulnerability assessment & system scanning with OpenVAS / Greenbone",
+    "pages": 12
+  },
+  {
+    "fileName": "Web Application Security Testing using OWASP ZAP.pdf",
+    "badge": "PDF",
+    "ext": "pdf",
+    "sizeBytes": 1328416,
+    "sizeLabel": "1.3 MB",
+    "url": "files/Web%20Application%20Security%20Testing%20using%20OWASP%20ZAP.pdf",
+    "description": "Automated & manual web app security testing using OWASP ZAP",
+    "pages": 15
+  }
+]
